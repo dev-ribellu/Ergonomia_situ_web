@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="co">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padlet Ergonomia - Lingua Corsa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="padlet-container">
+        <header class="padlet-header">
+            <h1>Ergonomia - Siti è Risorsi in Lingua Corsa</h1>
+            <p>Scoprite l'ergonomia è l'usu di a lingua corsa à traversu ste risorsi</p>
+        </header>
+        
+        <!-- Section Présentation du Site -->
+        <div class="presentation-section">
+            <div class="presentation-card">
+                <h2>🌐 Presentazione di u Prughjettu</h2>
+                <p>Scoprite l'ughjettivi è a visione di stu prughjettu d'analisi ergonomica</p>
+                <button class="audio-button presentation-btn" onclick="padletManager.playPresentationAudio()">
+                    <span class="audio-icon">🎙️</span>
+                    <span class="audio-text">Sente a presentazione di u situ</span>
+                </button>
+            </div>
+            
+            <div class="presentation-card">
+                <h2>👤 À Prupositu di Mè</h2>
+                <p>Presentazione persunale è di u mo travagliu nant'à l'ergonomia in lingua corsa</p>
+                <button class="audio-button personal-btn" onclick="padletManager.playPersonalAudio()">
+                    <span class="audio-icon">🎤</span>
+                    <span class="audio-text">Sente a mo presentazione</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Contrôles audio globaux -->
+        <div class="global-controls">
+            <button class="control-btn" onclick="padletManager.stopAllAudio()">
+                ⏹️ Piantà tuttu l'audio
+            </button>
+            <button class="control-btn" onclick="padletManager.pauseAudio()">
+                ⏸️ Pausa
+            </button>
+            <button class="control-btn" onclick="padletManager.resumeAudio()">
+                ▶️ Ripiglià
+            </button>
+        </div>
+        
+        <div class="padlet-grid" id="padletGrid">
+            <!-- I cartelli di i 5 siti sarani aghjuntu dinamicamente -->
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
